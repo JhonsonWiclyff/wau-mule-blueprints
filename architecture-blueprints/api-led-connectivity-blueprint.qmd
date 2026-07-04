@@ -1,0 +1,7 @@
+---
+title: "Blueprint: API-led Connectivity"
+---
+
+> Placeholder — conteúdo em construção.
+
+Diagrama de referência e racional de decisão para uma arquitetura API-led completa (System/Process/Experience APIs).

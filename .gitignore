@@ -1,0 +1,34 @@
+# Quarto build artifacts
+/.quarto/
+/_site/
+/site_libs/
+*_files/
+*_cache/
+
+# R / Python environments occasionally used in code chunks
+.Rproj.user/
+*.Rproj
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local environment
+.env
+.env.*
+*.local
+secrets/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (in case of future JS tooling for diagrams/assets)
+node_modules/

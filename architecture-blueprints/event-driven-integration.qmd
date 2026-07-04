@@ -1,0 +1,7 @@
+---
+title: "Blueprint: Integração Orientada a Eventos"
+---
+
+> Placeholder — conteúdo em construção.
+
+Diagrama de referência para integrações assíncronas via filas/tópicos (Anypoint MQ, Kafka) e padrões de idempotência.

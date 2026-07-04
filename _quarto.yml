@@ -1,0 +1,100 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "WAU Mule Blueprints"
+  description: "Blueprints de arquitetura, PoCs práticas e padrões de projeto para a comunidade MuleSoft."
+  site-url: "https://jhonsonwiclyff.github.io/wau-mule-blueprints"
+  repo-url: "https://github.com/JhonsonWiclyff/wau-mule-blueprints"
+  repo-actions: [issue]
+  page-navigation: true
+  back-to-top-navigation: true
+
+  navbar:
+    background: primary
+    pinned: true
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: design-practices/index.qmd
+        text: "Práticas de Design"
+      - href: poc-lab/index.qmd
+        text: "Laboratório de PoCs"
+      - href: architecture-blueprints/index.qmd
+        text: Blueprints
+      - href: security-governance/index.qmd
+        text: "Segurança & Governança"
+      - href: resources/index.qmd
+        text: Recursos
+    right:
+      - icon: github
+        href: https://github.com/JhonsonWiclyff/wau-mule-blueprints
+        text: Repositório GitHub
+      - icon: person-circle
+        href: https://github.com/JhonsonWiclyff
+        text: Perfil do Autor
+
+  sidebar:
+    - id: design-practices
+      title: "Práticas de Design"
+      style: floating
+      collapse-level: 1
+      contents:
+        - design-practices/index.qmd
+        - design-practices/api-led-connectivity.qmd
+        - design-practices/error-handling.qmd
+        - design-practices/naming-conventions.qmd
+
+    - id: poc-lab
+      title: "Laboratório de PoCs"
+      style: floating
+      collapse-level: 1
+      contents:
+        - poc-lab/index.qmd
+
+    - id: architecture-blueprints
+      title: "Blueprints de Arquitetura"
+      style: floating
+      collapse-level: 1
+      contents:
+        - architecture-blueprints/index.qmd
+        - architecture-blueprints/api-led-connectivity-blueprint.qmd
+        - architecture-blueprints/event-driven-integration.qmd
+
+    - id: security-governance
+      title: "Segurança & Governança"
+      style: floating
+      collapse-level: 1
+      contents:
+        - security-governance/index.qmd
+        - security-governance/api-security-patterns.qmd
+        - security-governance/governance-model.qmd
+
+    - id: resources
+      title: Recursos
+      style: floating
+      collapse-level: 1
+      contents:
+        - resources/index.qmd
+        - resources/glossary.qmd
+
+  page-footer:
+    left: "© 2026 WAU Mule Blueprints"
+    right:
+      - icon: github
+        href: https://github.com/JhonsonWiclyff/wau-mule-blueprints
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    highlight-style: github
+    smooth-scroll: true

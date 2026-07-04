@@ -1,0 +1,13 @@
+/* Ajustes finos para leitura técnica prolongada */
+body {
+  max-width: 900px;
+}
+
+pre.sourceCode {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.sidebar-item-text {
+  font-size: 0.95rem;
+}

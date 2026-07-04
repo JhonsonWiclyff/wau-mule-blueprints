@@ -1,0 +1,7 @@
+---
+title: "Modelo de Governança"
+---
+
+> Placeholder — conteúdo em construção.
+
+Descreverá o modelo de governança de APIs (ciclo de vida, categorização, ownership) em escala organizacional.

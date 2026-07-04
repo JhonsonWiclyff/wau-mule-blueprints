@@ -1,0 +1,42 @@
+---
+title: "WAU Mule Blueprints"
+subtitle: "Blueprints de arquitetura, PoCs práticas e padrões de projeto para MuleSoft"
+page-layout: full
+toc: false
+---
+
+## Bem-vindo
+
+Este site reúne, de forma prática e navegável, o conhecimento de arquitetura e integração construído em torno da plataforma MuleSoft. O foco é a experiência do desenvolvedor e do arquiteto: menos densidade de texto, mais exemplos executáveis.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### 📐 Práticas de Design
+Conceitos e convenções abstratas — API-led connectivity, tratamento de erros, nomenclatura — que orientam qualquer implementação.
+
+[Explorar →](design-practices/index.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🧪 Laboratório de PoCs
+Provas de conceito práticas e executáveis, prontas para clonar e rodar.
+
+[Explorar →](poc-lab/index.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🏗️ Blueprints de Arquitetura
+Arquiteturas de referência para cenários comuns de integração.
+
+[Explorar →](architecture-blueprints/index.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🔐 Segurança & Governança
+Padrões de segurança de API e modelos de governança para escala.
+
+[Explorar →](security-governance/index.qmd)
+:::
+
+:::

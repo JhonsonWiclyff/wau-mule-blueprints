@@ -1,0 +1,7 @@
+---
+title: "Padrões de Segurança de API"
+---
+
+> Placeholder — conteúdo em construção.
+
+Descreverá políticas de Anypoint (Client ID Enforcement, OAuth 2.0, rate limiting) e boas práticas de proteção de endpoints.

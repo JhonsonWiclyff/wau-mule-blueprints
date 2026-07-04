@@ -1,0 +1,17 @@
+---
+title: "Laboratório de PoCs"
+---
+
+Provas de conceito práticas e executáveis. Cada PoC vive em sua própria subpasta com código-fonte, instruções de execução e um `index.qmd` explicando o cenário — de forma independente e portátil, sem depender de caminhos fora da própria pasta.
+
+Convenção sugerida para cada nova PoC:
+
+```
+poc-lab/
+└── nome-da-poc/
+    ├── index.qmd      # contexto, objetivo e passo a passo
+    ├── src/           # projeto Mule / código-fonte
+    └── assets/        # diagramas e imagens específicos da PoC
+```
+
+Nenhuma PoC publicada ainda — esta seção será populada incrementalmente.

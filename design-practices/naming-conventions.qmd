@@ -1,0 +1,7 @@
+---
+title: "Convenções de Nomenclatura"
+---
+
+> Placeholder — conteúdo em construção.
+
+Descreverá convenções para nomes de flows, configs, variáveis e artefatos de projeto MuleSoft.

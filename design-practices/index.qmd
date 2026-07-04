@@ -1,0 +1,9 @@
+---
+title: "Práticas de Design"
+---
+
+Conceitos abstratos e convenções que orientam o design de integrações antes de qualquer implementação. Esta seção trata do "porquê" e do "como pensar" — as PoCs executáveis vivem no [Laboratório de PoCs](../poc-lab/index.qmd).
+
+- [API-led Connectivity](api-led-connectivity.qmd)
+- [Tratamento de Erros](error-handling.qmd)
+- [Convenções de Nomenclatura](naming-conventions.qmd)

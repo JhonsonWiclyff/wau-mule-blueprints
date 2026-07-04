@@ -1,0 +1,7 @@
+---
+title: "Glossário"
+---
+
+> Placeholder — conteúdo em construção.
+
+Termos e siglas usados ao longo do site (RAML, DataWeave, APIkit, etc.).

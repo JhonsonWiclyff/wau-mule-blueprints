@@ -1,0 +1,8 @@
+---
+title: "Blueprints de Arquitetura"
+---
+
+Arquiteturas de referência para cenários recorrentes de integração, com diagramas e racional de decisão.
+
+- [Blueprint de API-led Connectivity](api-led-connectivity-blueprint.qmd)
+- [Integração Orientada a Eventos](event-driven-integration.qmd)

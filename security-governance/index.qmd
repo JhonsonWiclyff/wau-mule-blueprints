@@ -1,0 +1,8 @@
+---
+title: "Segurança & Governança"
+---
+
+Padrões de segurança de API e modelos de governança para operar integrações em escala.
+
+- [Padrões de Segurança de API](api-security-patterns.qmd)
+- [Modelo de Governança](governance-model.qmd)

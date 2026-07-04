@@ -1,0 +1,7 @@
+---
+title: "Recursos"
+---
+
+Material de apoio transversal às demais seções.
+
+- [Glossário](glossary.qmd)

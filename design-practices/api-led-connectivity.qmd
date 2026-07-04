@@ -1,0 +1,7 @@
+---
+title: "API-led Connectivity"
+---
+
+> Placeholder — conteúdo em construção.
+
+Descreverá os três níveis de API (System, Process, Experience) e como estruturar contratos entre eles.

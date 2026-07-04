@@ -1,0 +1,7 @@
+---
+title: "Tratamento de Erros"
+---
+
+> Placeholder — conteúdo em construção.
+
+Descreverá estratégias de error handling em Mule 4 (On Error Continue/Propagate, error-mappings, global handlers).
